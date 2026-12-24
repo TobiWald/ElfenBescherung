@@ -4,7 +4,7 @@ Ein Elfenhaus für den Fernseher, mit Countdown bis zur Bescherung. Die Elfen ar
 
 ![Das Elfenhaus auf dem Fernseher](elfenhaus.jpg)
 
-## [⬇ App herunterladen](https://github.com/TobiWald/Elfenbescherung/releases/latest/download/Elfenhaus-Sender.apk)
+## [⬇ App herunterladen](https://github.com/TobiWald/Elfenbescherung/raw/main/Elfenhaus-Sender.apk)
 
 ## Was ihr braucht
 
