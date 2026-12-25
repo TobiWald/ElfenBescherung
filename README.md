@@ -14,6 +14,8 @@ Ein Elfenhaus für den Fernseher, mit Countdown bis zur Bescherung. Die Elfen ar
 
 Neuere Fire TV Sticks mit Vega OS gehen leider nicht, zum Beispiel der Fire TV Stick 4K Select und der Fire TV Stick HD von 2026. iPhones gehen auch nicht.
 
+Übers iPhone direkt geht es leider nicht, aber ihr braucht das Handy gar nicht! Installiert am Fernseher die kostenlose App ‚Downloader‘ aus dem App Store eures Fernsehers, erlaubt ihr einmal das Installieren unbekannter Apps und gebt dann einfach den Code 8340687 ein. Schon wird das Elfenhaus installiert. Frohe Weihnachten!
+
 ## So geht's
 
 1. `Elfenhaus-Sender.apk` auf dem Handy herunterladen und öffnen. Android fragt nach, weil die App nicht aus dem Play Store kommt.
