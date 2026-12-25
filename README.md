@@ -4,7 +4,7 @@ Ein Elfenhaus für den Fernseher, mit Countdown bis zur Bescherung. Die Elfen ar
 
 ![Das Elfenhaus auf dem Fernseher](elfenhaus.jpg)
 
-## [⬇ App herunterladen](https://github.com/TobiWald/Elfenbescherung/releases/download/v1.0/Elfenhaus-Sender.1.apk)
+## [⬇ App herunterladen](https://github.com/TobiWald/Elfenbescherung/raw/main/Elfenhaus-Sender.apk)
 
 ## Was ihr braucht
 
@@ -18,7 +18,7 @@ Neuere Fire TV Sticks mit Vega OS gehen leider nicht, zum Beispiel der Fire TV S
 
 ## So geht's
 
-1. `Elfenhaus-Sender.1.apk` auf dem Handy herunterladen und öffnen. Android fragt nach, weil die App nicht aus dem Play Store kommt.
+1. `Elfenhaus-Sender.apk` auf dem Handy herunterladen und öffnen. Android fragt nach, weil die App nicht aus dem Play Store kommt.
 2. In der App einstellen, wann Bescherung ist, wann die Elfen Feierabend haben und wann die Kinder nach oben sollen.
 3. Am Fernseher den Entwicklermodus und das USB-Debugging einschalten. Die App zeigt Schritt für Schritt, wo das ist.
 4. In der App auf den gefundenen Fernseher tippen und am Fernseher mit OK bestätigen.
